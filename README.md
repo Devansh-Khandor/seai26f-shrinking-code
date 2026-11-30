@@ -42,7 +42,7 @@ We evaluate seven treatments:
 ## Project Resources
 
 - **[Final Research Report (PDF)](deliverables/final_report.pdf)**
-- **[Final Project Presentation (PDF)](deliverables/final_presentation.pdf)**
+- **[Final Project Presentation (PowerPoint)](deliverables/final_presentation.pptx)**
 - [Consolidated Experimental Results](harness/results/consolidated/consolidated_report.md)
 - [Experimental Harness and Reproduction Guide](harness/README.md)
 - [Frozen Requirements](docs/requirements.md)
